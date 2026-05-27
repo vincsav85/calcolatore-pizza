@@ -1,0 +1,38 @@
+{
+    "Ricetta Napoletana": {
+        "farina": 1000,
+        "acqua": 700,
+        "sale": 16,
+        "lievito": 2,
+        "starter": [
+            "fresco",
+            "secco",
+            "madre"
+        ],
+        "procedimento": "Mescolare tutto in una planetaria per 20 minuti"
+    },
+    "Ricetta Siciliana": {
+        "farina": 1000,
+        "acqua": 700,
+        "sale": 16,
+        "lievito": 25,
+        "starter": [
+            "fresco",
+            "secco",
+            "madre"
+        ],
+        "procedimento": "Stesso procedimento della Napoletana"
+    },
+    "Sfincione": {
+        "farina": 1000,
+        "acqua": 700,
+        "sale": 16,
+        "lievito": 16,
+        "procedimento": "Mettere in planetaria e lasciare lievitare per 24H",
+        "starter": [
+            "fresco",
+            "secco",
+            "madre"
+        ]
+    }
+}
